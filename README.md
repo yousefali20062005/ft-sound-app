@@ -1,20 +1,19 @@
 <div align="center">
 
-<img src="./logo.png" alt="FT Music" width="180" />
+<img src="./logo.png" alt="FT Sound" width="180" />
 
-# FT Music
-### تطبيق الموسيقى الرسمي لعائلة Family Team (Windows Desktop Edition)
+# FT Sound
+### تطبيق الموسيقى لعائلة Family Team (ويندوز) — الاسم الجديد لـ FT Music
 
-**مشغل موسيقى عصري وسريع مع بث فوري، معادل صوت 10-Band EQ ومؤثرات 8D، كلمات الأغاني، وربط تلقائي مع Discord!**
+**مشغّل أغاني مبني من جديد بـ Rust: يفتح بلحظات، بواجهة زجاجية وعربية كاملة.**
 
 <br/>
 
-[![Download FT Music for Windows](https://img.shields.io/badge/⬇%20Download%20FT%20Music%20(Setup%20.exe)-v1.1.6-1DB954?style=for-the-badge&labelColor=0D0D10)](https://github.com/yousefali20062005/ft-music-app/releases/latest/download/FTMusic_Setup.exe)
+[![Download FT Sound for Windows](https://img.shields.io/badge/⬇%20Download%20FT%20Sound%20(Setup%20.exe)-v2.0.0-A78BFA?style=for-the-badge&labelColor=0D0D10)](https://github.com/yousefali20062005/ft-sound-app/releases/latest/download/FTSound_Setup.exe)
 
-[![Family Team Hub](https://img.shields.io/badge/🌐%20Family%20Team-Hub%20%26%20Discord-5865F2?style=for-the-badge&logoColor=white)](https://family-team.netlify.app/)
-[![Family Team Movies](https://img.shields.io/badge/🎬%20Movies%20%26%20Series-Desktop%20App-EAB963?style=for-the-badge&labelColor=09090E)](https://github.com/yousefali20062005/family-team-movies-app/releases/latest)
-[![FT Launcher](https://img.shields.io/badge/⛏%20FT%20Launcher-Minecraft-6366F1?style=for-the-badge&labelColor=0D0E14)](https://github.com/yousefali20062005/ft-launcher-app/releases/latest)
-[![FT Wallpapers](https://img.shields.io/badge/🖼%20FT%20Wallpapers-4K%20Live-00E5FF?style=for-the-badge&labelColor=070910)](https://github.com/yousefali20062005/ft-wallpapers-app/releases/latest)
+[![Family Team](https://img.shields.io/badge/🌐%20Family%20Team-Site-5865F2?style=for-the-badge&logoColor=white)](https://family-team.netlify.app/)
+[![Discord](https://img.shields.io/badge/Discord-Family%20Team-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/invite/5GaVpZuv5v)
+[![FT Hub](https://img.shields.io/badge/🏪%20FT%20Hub-All%20Apps-9171F8?style=for-the-badge&labelColor=0D0E14)](https://github.com/yousefali20062005/ft-hub-app/releases/latest)
 
 </div>
 
@@ -22,27 +21,32 @@
 
 <div dir="rtl">
 
-## ✨ أبرز المميزات
+## المميزات
 
-- **🎵 بث موسيقى سريع وتحميل محلي:** بحث وتشغيل فوري من YouTube / Deezer / iTunes مع دعم تنزيل الأغاني للاستماع دون إنترنت (`Offline Mode`) ودعم السحب والإفلات للملفات المحلية.
-- **🎛️ استوديو صوت احترافي (DSP & 8D):** معادل ترددات 10-Band EQ، صوت محيطي 8D، Slowed+Reverb، Crossfade ناعم، وتوحيد مستوى الصوت.
-- **🎮 ربط تلقائي مع Discord Rich Presence:** يظهر على حسابك بديسكورد اسم الأغنية والفنان والغلاف والوقت المتبقي لحظياً.
-- **📝 كلمات الأغاني المتزامنة (Lyrics):** جلب تلقائي لكلمات الأغاني مع وضع الغناء (`Sing Mode`).
-- **🔄 تحديثات تلقائية بضغطة زر:** يصلك إشعار داخل التطبيق فور صدور أي إصدار جديد للتحديث الصامت مع الحفاظ على جميع أغانيك وقوائمك.
+- **بحث وتشغيل:** أغاني وألبومات وفنانين وقوائم، مجاناً وبدون إعلانات.
+- **تنزيل الأغاني:** ملف `m4a` بالاسم والفنان والغلاف، يشتغل بأي مشغّل.
+- **ملفاتك المحلية:** ضيف مجلد أغانيك ويصير جزء من مكتبتك.
+- **كلمات متزامنة** ومعادل صوت (Equalizer).
+- **ثيمات زجاجية وشفافة** تشوف سطح المكتب من وراها، وشريط أغنية صغير فوق الشاشة يختفي وقت اللعب.
+- **عربي بالكامل** من اليمين لليسار، ولغات ثانية تختارها بأول تشغيل أو من الإعدادات.
+- **تحديث تلقائي** من داخل التطبيق.
 
 ---
 
-## 📥 طريقة التحميل والتثبيت (ويندوز 10 / 11 — 64-bit)
+## التحميل والتثبيت (ويندوز 10 / 11 — 64-bit)
 
-1. اضغط على **[تحميل أحدث إصدار للويندوز (`FTMusic_Setup.exe`)](https://github.com/yousefali20062005/ft-music-app/releases/latest/download/FTMusic_Setup.exe)** للتنزيل المباشر دائماً.
-2. شغّل ملف التثبيت:
-   > 💡 إذا ظهرت نافذة **Windows SmartScreen** الزرقاء في أول تشغيل فقط، اضغط **`More info` (معلومات إضافية)** ثم **`Run anyway` (التشغيل على أي حال)**.
-3. استمتع بالموسيقى — وسيتم إشعارك تلقائياً داخل التطبيق عند توفر أي تحديث جديد!
+1. نزّل **[`FTSound_Setup.exe`](https://github.com/yousefali20062005/ft-sound-app/releases/latest/download/FTSound_Setup.exe)** وشغّله.
+2. إذا طلعت نافذة **Windows SmartScreen** الزرقاء، اضغط **`More info`** ثم **`Run anyway`**.
+
+### عندك FT Music القديم؟
+
+التحديث يوصلك من داخل التطبيق ويبدله بـ FT Sound، وقوائمك وأغانيك المفضلة تنتقل وياك.
 
 ---
 
 <p align="center">
-  صُمّم خصيصاً لمجتمع وعائلة <strong>Family Team</strong> 💚
+  صُمّم لمجتمع <strong>Family Team</strong> 💜<br/>
+  <sub>الواجهة مبنية على مشروع Mystify مفتوح المصدر (رخصة MIT)، ونص الرخصة بملف <a href="./THIRD-PARTY-NOTICES.txt">THIRD-PARTY-NOTICES.txt</a>.</sub>
 </p>
 
 </div>
