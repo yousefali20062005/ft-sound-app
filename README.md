@@ -45,8 +45,7 @@
 ---
 
 <p align="center">
-  صُمّم لمجتمع <strong>Family Team</strong> 💜<br/>
-  <sub>الواجهة مبنية على مشروع Mystify مفتوح المصدر (رخصة MIT)، ونص الرخصة بملف <a href="./THIRD-PARTY-NOTICES.txt">THIRD-PARTY-NOTICES.txt</a>.</sub>
+  صُمّم لمجتمع <strong>Family Team</strong> 💜
 </p>
 
 </div>
