@@ -9,7 +9,7 @@
 
 <br/>
 
-[![Download FT Sound for Windows](https://img.shields.io/badge/⬇%20Download%20FT%20Sound%20(Setup%20.exe)-v2.0.0-A78BFA?style=for-the-badge&labelColor=0D0D10)](https://github.com/yousefali20062005/ft-sound-app/releases/latest/download/FTSound_Setup.exe)
+[![Download FT Sound for Windows](https://img.shields.io/badge/⬇%20Download%20FT%20Sound%20(Setup%20.exe)-v2.1.0-A78BFA?style=for-the-badge&labelColor=0D0D10)](https://github.com/yousefali20062005/ft-sound-app/releases/latest/download/FTSound_Setup.exe)
 
 [![Family Team](https://img.shields.io/badge/🌐%20Family%20Team-Site-5865F2?style=for-the-badge&logoColor=white)](https://family-team.netlify.app/)
 [![Discord](https://img.shields.io/badge/Discord-Family%20Team-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/invite/5GaVpZuv5v)
